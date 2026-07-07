@@ -1,0 +1,36 @@
+{
+  "is_inline": true,
+  "icon": { "type": "emoji", "emoji": "🎯" },
+  "title": [{ "type": "text", "text": { "content": "Leads" } }],
+  "initial_data_source": {
+    "properties": {
+      "Name": { "title": {} },
+      "Company": { "rich_text": {} },
+      "Role": { "rich_text": {} },
+      "Email": { "email": {} },
+      "Website": { "url": {} },
+      "Source": {
+        "select": {
+          "options": [
+            { "name": "Website", "color": "blue" },
+            { "name": "Pricing page", "color": "purple" },
+            { "name": "Webinar", "color": "orange" },
+            { "name": "Referral", "color": "green" },
+            { "name": "Event", "color": "pink" }
+          ]
+        }
+      },
+      "Status": {
+        "select": {
+          "options": [
+            { "name": "New", "color": "red" },
+            { "name": "Researching", "color": "yellow" },
+            { "name": "Brief Ready", "color": "green" },
+            { "name": "Meeting Scheduled", "color": "blue" }
+          ]
+        }
+      },
+      "Meeting Date": { "date": {} }
+    }
+  }
+}

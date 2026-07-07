@@ -1,0 +1,24 @@
+[
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Discovery — Lumenflow (Maya Chen)" } }] },
+      "Company": { "rich_text": [{ "type": "text", "text": { "content": "Lumenflow" } }] },
+      "Attendee": { "rich_text": [{ "type": "text", "text": { "content": "Maya Chen" } }] },
+      "Attendee Role": { "rich_text": [{ "type": "text", "text": { "content": "VP Engineering, Product & Design" } }] },
+      "Call Date": { "date": { "start": "2026-07-06" } },
+      "Follow-up Status": { "select": { "name": "Needs Draft" } }
+    },
+    "markdown": "## Context\n\n30-minute discovery call following a pricing-page inquiry. Lumenflow is a dev-tools platform, ~480 employees. Maya owns Engineering, Product, and Design; the doc-stack decision sits with her.\n\n## What they told us\n\n- Documentation is fragmented across Confluence, Google Docs, Slack threads, Jira, and Figma. Direct quote: \"Our specs live in five different tools and none of them agree.\"\n- Meeting notes are chaos — every team does its own thing, decisions get lost, and new hires can't find anything.\n- The CEO wants an \"AI story\" by end of quarter, but Maya is wary of adding yet another tool. Direct quote: \"I don't want another tool — I want fewer tools.\"\n- Interested but not ready to buy: wants to see how consolidation would actually work before committing.\n\n## Current stack\n\nConfluence (legacy), Google Workspace, Slack, Jira, Figma, GitHub.\n\n## Timeline and buying signals\n\nEvaluating doc consolidation this quarter. Security review must happen early — SOC 2 report and data-residency answers requested.\n\n## Agreed next step\n\nSend the security one-pager and set up an intro with a solutions engineer for the week of July 13.\n"
+  },
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Discovery — Harborline Logistics (Derek Okafor)" } }] },
+      "Company": { "rich_text": [{ "type": "text", "text": { "content": "Harborline Logistics" } }] },
+      "Attendee": { "rich_text": [{ "type": "text", "text": { "content": "Derek Okafor" } }] },
+      "Attendee Role": { "rich_text": [{ "type": "text", "text": { "content": "Head of Operations" } }] },
+      "Call Date": { "date": { "start": "2026-07-01" } },
+      "Follow-up Status": { "select": { "name": "Drafted" } }
+    },
+    "markdown": "## Context\n\nDiscovery call with the ops lead of a ~900-person freight logistics platform. Running a 20-seat pilot for SOP documentation.\n\n## What they told us\n\n- SOPs live in a shared drive nobody updates; ops incidents repeat because runbooks are stale.\n- Pilot team liked databases + templates but went quiet after week 2 — capacity, not interest.\n\n## Agreed next step\n\nCheck in on pilot feedback and offer a template review session. (Follow-up already drafted — kept here as a worked example of the drafted state.)\n"
+  }
+]

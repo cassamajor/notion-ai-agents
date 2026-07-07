@@ -1,0 +1,29 @@
+{
+  "is_inline": true,
+  "icon": { "type": "emoji", "emoji": "📈" },
+  "title": [{ "type": "text", "text": { "content": "Prospects" } }],
+  "initial_data_source": {
+    "properties": {
+      "Name": { "title": {} },
+      "Contact": { "rich_text": {} },
+      "Stage": {
+        "select": {
+          "options": [
+            { "name": "New", "color": "gray" },
+            { "name": "Contacted", "color": "brown" },
+            { "name": "Discovery", "color": "orange" },
+            { "name": "Evaluation", "color": "yellow" },
+            { "name": "Proposal", "color": "blue" },
+            { "name": "Closed Won", "color": "green" },
+            { "name": "Closed Lost", "color": "red" }
+          ]
+        }
+      },
+      "Last Touch": { "date": {} },
+      "Next Step": { "rich_text": {} },
+      "Next Step Due": { "date": {} },
+      "Trigger Event": { "rich_text": {} },
+      "Notes": { "rich_text": {} }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Maya Chen" } }] },
+      "Company": { "rich_text": [{ "type": "text", "text": { "content": "Lumenflow — dev-tools platform, ~480 employees" } }] },
+      "Role": { "rich_text": [{ "type": "text", "text": { "content": "VP Engineering, Product & Design" } }] },
+      "Email": { "email": "maya.chen@lumenflow.example" },
+      "Website": { "url": "https://lumenflow.example" },
+      "Source": { "select": { "name": "Pricing page" } },
+      "Status": { "select": { "name": "New" } },
+      "Meeting Date": { "date": { "start": "2026-07-08" } }
+    }
+  },
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Derek Okafor" } }] },
+      "Company": { "rich_text": [{ "type": "text", "text": { "content": "Harborline Logistics — freight ops platform, ~900 employees" } }] },
+      "Role": { "rich_text": [{ "type": "text", "text": { "content": "Head of Operations" } }] },
+      "Email": { "email": "d.okafor@harborline.example" },
+      "Website": { "url": "https://harborline.example" },
+      "Source": { "select": { "name": "Website" } },
+      "Status": { "select": { "name": "Meeting Scheduled" } },
+      "Meeting Date": { "date": { "start": "2026-07-08" } }
+    }
+  },
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Priya Raghavan" } }] },
+      "Company": { "rich_text": [{ "type": "text", "text": { "content": "Nimbus Health — digital health platform, ~350 employees" } }] },
+      "Role": { "rich_text": [{ "type": "text", "text": { "content": "VP Product" } }] },
+      "Email": { "email": "priya.r@nimbushealth.example" },
+      "Website": { "url": "https://nimbushealth.example" },
+      "Source": { "select": { "name": "Webinar" } },
+      "Status": { "select": { "name": "Meeting Scheduled" } },
+      "Meeting Date": { "date": { "start": "2026-07-08" } }
+    }
+  },
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Tom Alvarez" } }] },
+      "Company": { "rich_text": [{ "type": "text", "text": { "content": "Brightside Robotics — warehouse automation, ~120 employees" } }] },
+      "Role": { "rich_text": [{ "type": "text", "text": { "content": "COO" } }] },
+      "Email": { "email": "tom@brightsiderobotics.example" },
+      "Website": { "url": "https://brightsiderobotics.example" },
+      "Source": { "select": { "name": "Referral" } },
+      "Status": { "select": { "name": "New" } }
+    }
+  },
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Sofia Marek" } }] },
+      "Company": { "rich_text": [{ "type": "text", "text": { "content": "Atlas Ledger — fintech infrastructure, ~600 employees" } }] },
+      "Role": { "rich_text": [{ "type": "text", "text": { "content": "Director of PMO" } }] },
+      "Email": { "email": "s.marek@atlasledger.example" },
+      "Website": { "url": "https://atlasledger.example" },
+      "Source": { "select": { "name": "Event" } },
+      "Status": { "select": { "name": "New" } }
+    }
+  },
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Jonah Fields" } }] },
+      "Company": { "rich_text": [{ "type": "text", "text": { "content": "Quill & Query — research SaaS, ~80 employees" } }] },
+      "Role": { "rich_text": [{ "type": "text", "text": { "content": "CEO" } }] },
+      "Email": { "email": "jonah@quillquery.example" },
+      "Website": { "url": "https://quillquery.example" },
+      "Source": { "select": { "name": "Website" } },
+      "Status": { "select": { "name": "Researching" } }
+    }
+  }
+]

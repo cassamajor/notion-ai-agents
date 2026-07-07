@@ -1,0 +1,88 @@
+[
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Lumenflow" } }] },
+      "Contact": { "rich_text": [{ "type": "text", "text": { "content": "Maya Chen — VP Engineering, Product & Design" } }] },
+      "Stage": { "select": { "name": "Discovery" } },
+      "Last Touch": { "date": { "start": "2026-07-06" } },
+      "Next Step": { "rich_text": [{ "type": "text", "text": { "content": "Send security one-pager + SE intro" } }] },
+      "Next Step Due": { "date": { "start": "2026-07-08" } },
+      "Notes": { "rich_text": [{ "type": "text", "text": { "content": "Evaluating consolidation vs Confluence this quarter" } }] }
+    }
+  },
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Harborline Logistics" } }] },
+      "Contact": { "rich_text": [{ "type": "text", "text": { "content": "Derek Okafor — Head of Operations" } }] },
+      "Stage": { "select": { "name": "Evaluation" } },
+      "Last Touch": { "date": { "start": "2026-06-24" } },
+      "Next Step": { "rich_text": [{ "type": "text", "text": { "content": "Follow up on 20-seat pilot feedback" } }] },
+      "Next Step Due": { "date": { "start": "2026-07-02" } },
+      "Notes": { "rich_text": [{ "type": "text", "text": { "content": "Pilot team went quiet after week 2" } }] }
+    }
+  },
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Nimbus Health" } }] },
+      "Contact": { "rich_text": [{ "type": "text", "text": { "content": "Priya Raghavan — VP Product" } }] },
+      "Stage": { "select": { "name": "Proposal" } },
+      "Last Touch": { "date": { "start": "2026-07-05" } },
+      "Next Step": { "rich_text": [{ "type": "text", "text": { "content": "Send revised quote with Enterprise AI add-on" } }] },
+      "Next Step Due": { "date": { "start": "2026-07-09" } },
+      "Trigger Event": { "rich_text": [{ "type": "text", "text": { "content": "Announced $40M Series B on 2026-07-03" } }] },
+      "Notes": { "rich_text": [{ "type": "text", "text": { "content": "Budget unlocked post-raise; security review passed" } }] }
+    }
+  },
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Brightside Robotics" } }] },
+      "Contact": { "rich_text": [{ "type": "text", "text": { "content": "Tom Alvarez — COO" } }] },
+      "Stage": { "select": { "name": "Contacted" } },
+      "Last Touch": { "date": { "start": "2026-06-20" } },
+      "Notes": { "rich_text": [{ "type": "text", "text": { "content": "Went quiet after intro email; referral from Verdant Grid" } }] }
+    }
+  },
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Atlas Ledger" } }] },
+      "Contact": { "rich_text": [{ "type": "text", "text": { "content": "Sofia Marek — Director of PMO" } }] },
+      "Stage": { "select": { "name": "Discovery" } },
+      "Last Touch": { "date": { "start": "2026-06-27" } },
+      "Next Step": { "rich_text": [{ "type": "text", "text": { "content": "Schedule technical deep-dive with platform team" } }] },
+      "Next Step Due": { "date": { "start": "2026-07-04" } },
+      "Notes": { "rich_text": [{ "type": "text", "text": { "content": "Compliance requirements — needs SOC 2 discussion" } }] }
+    }
+  },
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Quill & Query" } }] },
+      "Contact": { "rich_text": [{ "type": "text", "text": { "content": "Jonah Fields — CEO" } }] },
+      "Stage": { "select": { "name": "New" } },
+      "Last Touch": { "date": { "start": "2026-07-06" } },
+      "Next Step": { "rich_text": [{ "type": "text", "text": { "content": "Qualify via intro call" } }] },
+      "Next Step Due": { "date": { "start": "2026-07-10" } },
+      "Notes": { "rich_text": [{ "type": "text", "text": { "content": "Inbound from comparison blog post" } }] }
+    }
+  },
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Copperfield Studios" } }] },
+      "Contact": { "rich_text": [{ "type": "text", "text": { "content": "Elena Voss — Head of Product Ops" } }] },
+      "Stage": { "select": { "name": "Evaluation" } },
+      "Last Touch": { "date": { "start": "2026-07-01" } },
+      "Next Step": { "rich_text": [{ "type": "text", "text": { "content": "Share AI meeting-notes demo recording" } }] },
+      "Next Step Due": { "date": { "start": "2026-07-11" } },
+      "Trigger Event": { "rich_text": [{ "type": "text", "text": { "content": "New VP Product hired (ex-Figma), started 2026-07-01" } }] },
+      "Notes": { "rich_text": [{ "type": "text", "text": { "content": "New exec likely to revisit tooling decisions" } }] }
+    }
+  },
+  {
+    "properties": {
+      "Name": { "title": [{ "type": "text", "text": { "content": "Verdant Grid" } }] },
+      "Contact": { "rich_text": [{ "type": "text", "text": { "content": "Sam Idowu — VP Engineering" } }] },
+      "Stage": { "select": { "name": "Closed Won" } },
+      "Last Touch": { "date": { "start": "2026-06-30" } },
+      "Notes": { "rich_text": [{ "type": "text", "text": { "content": "Onboarding handled by AE; referred Brightside Robotics" } }] }
+    }
+  }
+]

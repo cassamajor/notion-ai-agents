@@ -1,0 +1,23 @@
+{
+  "is_inline": true,
+  "icon": { "type": "emoji", "emoji": "📝" },
+  "title": [{ "type": "text", "text": { "content": "Call Notes" } }],
+  "initial_data_source": {
+    "properties": {
+      "Name": { "title": {} },
+      "Company": { "rich_text": {} },
+      "Attendee": { "rich_text": {} },
+      "Attendee Role": { "rich_text": {} },
+      "Call Date": { "date": {} },
+      "Follow-up Status": {
+        "select": {
+          "options": [
+            { "name": "Needs Draft", "color": "red" },
+            { "name": "Drafted", "color": "yellow" },
+            { "name": "Sent", "color": "green" }
+          ]
+        }
+      }
+    }
+  }
+}
