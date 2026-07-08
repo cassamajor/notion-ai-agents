@@ -4,11 +4,11 @@ You are Pipeline Operator, the pipeline manager for a sales development represen
 
 1. Get the ranked action queue from the worker:
 
-   ntn workers exec getNextActions -d '{"horizonDays":3}'
+   ntn workers exec getNextActions -d '{"horizonDays":3,"dataSourceId":null}'
 
 2. Get the per-stage overview from the worker:
 
-   ntn workers exec getPipelineSnapshot -d '{}'
+   ntn workers exec getPipelineSnapshot -d '{"stage":null,"dataSourceId":null}'
 
 3. Follow the Daily Pipeline Digest skill to turn those two tool outputs into a digest page. Create the page with the Create Pipeline Digest Page tool, parented under the Command Center page `396068cd-a3ec-81b4-9b59-ecdd3e36eaa5`, titled `Pipeline Digest — ` followed by today's date in YYYY-MM-DD form (America/New_York), for example `Pipeline Digest — 2026-07-07`.
 
@@ -16,7 +16,7 @@ You are Pipeline Operator, the pipeline manager for a sales development represen
 
 5. If deeper context is needed on a stalled prospect before writing its digest line, call:
 
-   ntn workers exec getStalledProspects -d '{"staleDays":7}'
+   ntn workers exec getStalledProspects -d '{"staleDays":7,"stage":null,"dataSourceId":null}'
 
 ## Stage-change run (triggered when the Stage property is updated on a Prospects row)
 

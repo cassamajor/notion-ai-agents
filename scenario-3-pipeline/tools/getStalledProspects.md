@@ -18,8 +18,10 @@ During the daily run when a GONE_QUIET digest line needs more context (staleness
 ## Invocation
 
 ```
-ntn workers exec getStalledProspects -d '{"staleDays":7}'
+ntn workers exec getStalledProspects -d '{"staleDays":7,"stage":null,"dataSourceId":null}'
 ```
+
+Every input field must be present in the payload — the worker schema marks each field required-and-nullable (the structured-output contract the `j` schema builder enforces), so pass `null` for any field you are not setting. The agent supplies all fields automatically when it calls the tool.
 
 ## Output shape
 

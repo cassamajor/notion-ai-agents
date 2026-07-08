@@ -13,14 +13,14 @@ traceable to a worker result, so the SDR can trust it without re-checking the pi
   `healthy` list. Get it with:
 
   ```
-  ntn workers exec getNextActions -d '{"horizonDays":3}'
+  ntn workers exec getNextActions -d '{"horizonDays":3,"dataSourceId":null}'
   ```
 
 - `getPipelineSnapshot` output — per-stage `count` and `aging` (min/median/max days since Last
   Touch). Get it with:
 
   ```
-  ntn workers exec getPipelineSnapshot -d '{}'
+  ntn workers exec getPipelineSnapshot -d '{"stage":null,"dataSourceId":null}'
   ```
 
 - Optionally, `getStalledProspects` output for extra re-engagement detail on a GONE_QUIET line.

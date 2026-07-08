@@ -17,8 +17,10 @@ First step of every daily run, and whenever the SDR asks "what should I do next"
 ## Invocation
 
 ```
-ntn workers exec getNextActions -d '{"horizonDays":3}'
+ntn workers exec getNextActions -d '{"horizonDays":3,"dataSourceId":null}'
 ```
+
+Every input field must be present in the payload — the worker schema marks each field required-and-nullable (the structured-output contract the `j` schema builder enforces), so pass `null` for any field you are not setting. The agent supplies all fields automatically when it calls the tool.
 
 ## Output shape
 

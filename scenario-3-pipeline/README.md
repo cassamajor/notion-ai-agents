@@ -79,7 +79,7 @@ Under ten minutes once the worker above is deployed:
 With the seeded workspace ("today" = 2026-07-07):
 
 ```
-ntn workers exec getNextActions -d '{"horizonDays":3}'
+ntn workers exec getNextActions -d '{"horizonDays":3,"dataSourceId":null}'
 ```
 
 returns seven ranked actions — Nimbus Health and Copperfield Studios (TRIGGER_EVENT) first, then
@@ -87,7 +87,7 @@ Harborline Logistics and Atlas Ledger (OVERDUE), then Lumenflow and Quill & Quer
 Brightside Robotics (GONE_QUIET).
 
 ```
-ntn workers exec getStalledProspects -d '{"staleDays":7}'
+ntn workers exec getStalledProspects -d '{"staleDays":7,"stage":null,"dataSourceId":null}'
 ```
 
 returns exactly three stalled rows, most-stale first: Brightside Robotics (17d), Harborline

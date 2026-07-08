@@ -44,11 +44,19 @@ npm run check   # tsc --noEmit
 npm test        # offline suite, no network or credentials needed
 ```
 
-Optional local invocation (copy `.env.example` to `.env` first):
+Optional local invocation. Copy `.env.example` to `.env` first and add a
+`NOTION_API_TOKEN` (an internal integration token with access to the Prospects
+database) — the injected Notion client needs it to reach the data plane. Deployed
+runs under a Custom Agent get this token from the platform automatically.
 
 ```zsh
-ntn workers exec getNextActions --local -d '{}'
+ntn workers exec getNextActions --local -d '{"horizonDays":null,"dataSourceId":null}'
 ```
+
+Every input field must appear in the payload, using `null` for defaults: the `j`
+schema builder marks each field required-and-nullable (the structured-output
+contract shared by Anthropic and OpenAI), so omitting a field fails validation.
+The agent supplies all fields automatically when it calls a tool.
 
 ## Deploy
 
@@ -62,5 +70,5 @@ ntn workers env set PROSPECTS_DATA_SOURCE_ID=20592383-f833-4ce6-8f3a-b1e764bc97d
 After deploy, the agent calls the tools by key, for example:
 
 ```zsh
-ntn workers exec getNextActions -d '{"horizonDays":3}'
+ntn workers exec getNextActions -d '{"horizonDays":3,"dataSourceId":null}'
 ```

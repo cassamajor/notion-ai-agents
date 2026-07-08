@@ -102,7 +102,13 @@ ntn api <path> --docs
 
 ## Worker (deployed by the orchestrator in Phase 5)
 
-- Worker name: `pipeline-analyst`; env `PROSPECTS_DATA_SOURCE_ID=20592383-f833-4ce6-8f3a-b1e764bc97d0`.
+- Worker name: `pipeline-analyst`; worker ID `019f3fc2-d040-7219-a116-affcee03460f`; env
+  `PROSPECTS_DATA_SOURCE_ID=20592383-f833-4ce6-8f3a-b1e764bc97d0`.
 - Tools (agents may reference these keys): `getPipelineSnapshot`, `getStalledProspects`,
   `getNextActions`.
-- Exec form: `ntn workers exec <toolKey> -d '{"staleDays":7}'`.
+- Exec form (every schema field must be present, `null` for defaults — the `j` builder marks each
+  field required-and-nullable):
+  `ntn workers exec getStalledProspects -d '{"staleDays":7,"stage":null,"dataSourceId":null}'`.
+- Data-plane auth: `ntn workers exec` outside a Custom Agent has no `NOTION_API_TOKEN`; the platform
+  injects it automatically when the agent runs the tool. For manual CLI exec, set `NOTION_API_TOKEN`
+  (internal integration token) on the worker env or in a local `.env` for `--local`.

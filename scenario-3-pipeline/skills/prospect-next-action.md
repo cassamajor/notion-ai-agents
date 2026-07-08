@@ -12,13 +12,13 @@ stage change or when the SDR asks about one prospect by name — without re-deri
   `healthy`:
 
   ```
-  ntn workers exec getNextActions -d '{"horizonDays":3}'
+  ntn workers exec getNextActions -d '{"horizonDays":3,"dataSourceId":null}'
   ```
 
 - Optionally, `getStalledProspects` for extra staleness detail if the prospect is GONE_QUIET:
 
   ```
-  ntn workers exec getStalledProspects -d '{"staleDays":7}'
+  ntn workers exec getStalledProspects -d '{"staleDays":7,"stage":null,"dataSourceId":null}'
   ```
 
 ## Instructions

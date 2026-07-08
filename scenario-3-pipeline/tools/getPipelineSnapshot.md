@@ -17,14 +17,16 @@ Second step of every daily run (fills the Pipeline snapshot section of the diges
 ## Invocation
 
 ```
-ntn workers exec getPipelineSnapshot -d '{}'
+ntn workers exec getPipelineSnapshot -d '{"stage":null,"dataSourceId":null}'
 ```
 
 Scoped to one stage:
 
 ```
-ntn workers exec getPipelineSnapshot -d '{"stage":"Discovery"}'
+ntn workers exec getPipelineSnapshot -d '{"stage":"Discovery","dataSourceId":null}'
 ```
+
+Every input field must be present in the payload — the worker schema marks each field required-and-nullable (the structured-output contract the `j` schema builder enforces), so pass `null` for any field you are not setting. The agent supplies all fields automatically when it calls the tool.
 
 ## Output shape
 
